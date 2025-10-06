@@ -7,7 +7,7 @@ The Parcel Delivery System is a full-stack web application designed to simulate 
 This system is structured across four separate repositories housed in a dedicated GitHub Organization.
 
 ➡️ View All Source Code Repositories on the Parcel-Delivery-System Organization 
-https://github.com/Parcel-Delivery-System⬅️
+https://github.com/Parcel-Delivery-System  ⬅️
 
 ## ⚙️ Technical Architecture
 The system comprises four separate applications and a shared database, connected via a single RESTful API.
